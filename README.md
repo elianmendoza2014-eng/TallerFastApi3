@@ -30,6 +30,8 @@
 | Proyecto | Plataforma | Enlace |
 |---|---|---|
 | **Chatbot de Telegram** | Ejecución local | Requiere mantener el proceso activo |
+| **Computer Vision (API)** | Render | [Documentación `/docs`](https://computer-vision-api-eztk.onrender.com/docs) |
+| **Computer Vision (Interfaz)** | Vercel | [Abrir aplicación](https://tallerfastapi3-frontend.vercel.app) |
 | **Random Forest** | Streamlit Community Cloud | [Abrir aplicación](https://tallerfastapi-hbzqjsyhklcxcljm92ng9d.streamlit.app/) |
 | **Regresión lineal (API)** | Railway | [Documentación `/docs`](https://linear-regression-api-production.up.railway.app/docs) |
 | **Regresión lineal (Interfaz)** | Railway | [Abrir aplicación](https://computer-vision-api-production-1ab3a4ed.up.railway.app) |
@@ -65,7 +67,14 @@ Sistema híbrido de detección facial. Procesa imágenes estáticas (`rostros.we
 | | |
 |---|---|
 | **Tecnología** | Python, OpenCV, FastAPI, Jupyter Notebook, HTML5, Tailwind CSS, face-api.js |
-| **Ejecución** | API en Render (`/docs`) e Interfaz en Vercel |
+| **Despliegue** | Render (API) y Vercel (Interfaz) |
+
+### Enlaces de despliegue (Computer Vision)
+
+| Servicio | Descripción | Enlace |
+|---|---|---|
+| **API de Detección Facial (Render - FastAPI + OpenCV)** | Documentación interactiva Swagger UI (`/detect/sample`, `/detect`, `/detect/image`) | [Documentación `/docs`](https://computer-vision-api-eztk.onrender.com/docs) |
+| **Interfaz Web (Vercel)** | Visualización de fotografía procesada y detección en vivo con cámara | [Abrir aplicación](https://tallerfastapi3-frontend.vercel.app) |
 
 <details>
 <summary>Ejecutar localmente</summary>
